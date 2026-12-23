@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>半墙 Halfwall studio</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#dfe8e8" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header>
+    <a class="mark" href="./" aria-label="半墙 Halfwall">
+      <span class="han" aria-hidden="true"><i>半墙</i><i>半墙</i></span>
+      <span class="lat" aria-hidden="true">Halfwall</span>
+    </a>
+    <button id="lang" type="button"></button>
+  </header>
+  <main>
+    <section id="inbox" aria-labelledby="inbox-title"></section>
+    <article id="detail" aria-live="off"></article>
+  </main>
+  <p id="said" class="quiet" role="status"></p>
+  <script type="module" src="/src/studio.ts"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+node_modules
+dist
+shots
+# Kept on this computer: planning notes and unposted social posts
+launch
+.impeccable
+PRODUCT.md
+scripts/rednote.mjs
+scripts/launch-images.mjs
